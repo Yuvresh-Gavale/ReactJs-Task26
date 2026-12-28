@@ -43,6 +43,8 @@ To create a production build:
 ```bash
 npm run build
 ```
+<br>
+live preview: https://react26task.netlify.app/
 
 ## Author
 Yuvresh Gavale
