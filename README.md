@@ -1,4 +1,3 @@
-# ReactJs-Task26
 # Task-26 – React Card Layout Enhancement
 
 ## Project Overview

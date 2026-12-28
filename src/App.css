@@ -1,0 +1,33 @@
+body {
+  background-color: black;
+}
+
+
+
+/* BOX-BORDER */
+/* BOX-BORDER */
+
+.rainbow-border {
+  position: relative;
+  isolation: isolate;
+  border: 5px solid transparent;
+  border-radius: 12px;
+  background:
+    linear-gradient(black, black) padding-box,
+    conic-gradient(
+      from var(--angle, 0deg),
+      red, orange, yellow,lime,cyan,blue, violet,red
+    ) border-box;
+  animation: rainbow-spin 3s linear infinite;
+}
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes rainbow-spin {
+  to {
+    --angle: 360deg;
+  }
+}
